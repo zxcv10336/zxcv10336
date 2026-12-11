@@ -8,6 +8,7 @@
 
 <br/><br/>
 
+[![站点](https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E7%AB%99-zxcv10336.github.io-E62E8C?style=flat-square&logo=astro&logoColor=white)](https://zxcv10336.github.io)
 [![酷安](https://img.shields.io/badge/%E9%85%B7%E5%AE%89-697912-11A75C?style=flat-square&logo=android&logoColor=white)](https://www.coolapk.com/u/697912)
 [![微信公众号](https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E4%BA%91%E4%B8%8A%E9%A9%BF-07C160?style=flat-square&logo=wechat&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-1370773709@qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1370773709@qq.com)
