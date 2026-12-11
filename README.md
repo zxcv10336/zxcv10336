@@ -10,7 +10,7 @@
 
 [![酷安](https://img.shields.io/badge/%E9%85%B7%E5%AE%89-697912-11A75C?style=flat-square&logo=android&logoColor=white)](https://www.coolapk.com/u/697912)
 [![微信公众号](https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E4%BA%91%E4%B8%8A%E9%A9%BF-07C160?style=flat-square&logo=wechat&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-zxcv10336@users.noreply.github.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zxcv10336@users.noreply.github.com)
+[![Email](https://img.shields.io/badge/Email-1370773709@qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1370773709@qq.com)
 [![GitHub](https://img.shields.io/badge/GitHub-zxcv10336-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zxcv10336)
 ![访客](https://komarev.com/ghpvc/?username=zxcv10336&style=flat-square&color=E62E8C&label=%E8%AE%BF%E5%AE%A2)
 ![关注者](https://img.shields.io/github/followers/zxcv10336?style=flat-square&color=5865F2&label=%E5%85%B3%E6%B3%A8)
