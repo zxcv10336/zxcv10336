@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="昇卿 SHENGQING —— 白天整理卷宗，晚上把 Android 拆开看看">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img src="assets/hero-light.png" width="100%" alt="昇卿 SHENGQING —— 白天整理卷宗，晚上把 Android 拆开看看">
 </picture>
 
 <p>
@@ -30,10 +30,10 @@
 写原生 App、改 LSPosed 模块、也写小说——共同点是：<strong>做出来的东西要真的能被用</strong>，而不是停在演示里。</p>
 
 <ul>
-<li>🎖️ <strong>身份</strong>：一级警员（法学在读）／独立开发者</li>
-<li>🌙 <strong>在线时段</strong>：22:00 — 02:00，灵感比睡意先到</li>
-<li>🛠️ <strong>主武器</strong>：Android Studio／Frida／Hexo</li>
-<li>📮 <strong>找人</strong>：酷安私信最快，邮件其次</li>
+<li><strong>身份</strong>｜一级警员（法学在读）／独立开发者</li>
+<li><strong>在线时段</strong>｜22:00 — 02:00，灵感比睡意先到</li>
+<li><strong>主武器</strong>｜Android Studio／Frida／Hexo</li>
+<li><strong>找人</strong>｜酷安私信最快，邮件其次</li>
 </ul>
 
 </td>
