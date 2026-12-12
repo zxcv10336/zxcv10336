@@ -201,6 +201,6 @@ Android 逆向
 <img alt="关注者" src="https://img.shields.io/github/followers/zxcv10336?style=flat-square&color=7C5CFF&label=%E5%85%B3%E6%B3%A8">
 <img alt="仓库" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fzxcv10336&query=public_repos&label=%E4%BB%93%E5%BA%93&color=FFD166&style=flat-square">
 
-<sub>本页的插画与图形全部手写 SVG，没有一张位图。</sub>
+<sub>除这张头像外，本页所有图形都是手写 SVG，改了参数就能重新导出。</sub>
 
 </div>

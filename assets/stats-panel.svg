@@ -28,7 +28,7 @@
       </g><g>
         <rect x="242" y="78" width="186" height="104" rx="14" fill="#ffffff" opacity=".055"/>
         <rect x="242" y="78" width="186" height="104" rx="14" fill="none" stroke="#FFD166" stroke-opacity=".28"/>
-        <text x="262" y="120" font-size="34" font-weight="800" fill="#FFD166">59</text>
+        <text x="262" y="120" font-size="34" font-weight="800" fill="#FFD166">61</text>
         <text x="262" y="154" font-size="13" fill="#C6B6D2">近一年提交</text>
         <circle cx="406" cy="100" r="4" fill="#FFD166" opacity=".7"/>
       </g><g>
@@ -40,13 +40,14 @@
       </g><g>
         <rect x="646" y="78" width="186" height="104" rx="14" fill="#ffffff" opacity=".055"/>
         <rect x="646" y="78" width="186" height="104" rx="14" fill="none" stroke="#7DD3FC" stroke-opacity=".28"/>
-        <text x="666" y="120" font-size="34" font-weight="800" fill="#7DD3FC">5</text>
+        <text x="666" y="120" font-size="34" font-weight="800" fill="#7DD3FC">4</text>
         <text x="666" y="154" font-size="13" fill="#C6B6D2">语言种类</text>
         <circle cx="810" cy="100" r="4" fill="#7DD3FC" opacity=".7"/>
       </g>
-      <text x="40" y="216" font-size="13" letter-spacing="3" fill="#B9A6C4" font-weight="700">▍语言分布（按代码量）</text>
-<rect x="40.0" y="232" width="541.6" height="22" rx="6" fill="#ED8B00" opacity=".9"/><rect x="583.6" y="232" width="155.1" height="22" rx="6" fill="#3776AB" opacity=".9"/><rect x="740.7" y="232" width="63.6" height="22" rx="6" fill="#563D7C" opacity=".9"/><rect x="806.3" y="232" width="28.4" height="22" rx="6" fill="#F1E05A" opacity=".9"/><rect x="836.7" y="232" width="19.5" height="22" rx="6" fill="#34D399" opacity=".9"/><text x="50.0" y="248" font-size="12" fill="#221826" font-weight="700">Java 66%</text><text x="593.6" y="248" font-size="12" fill="#221826" font-weight="700">Python 19%</text><text x="750.7" y="248" font-size="12" fill="#221826" font-weight="700">CSS 8%</text>
-      <text x="40" y="278" font-size="12" fill="#8A7A96">数据每晚由 GitHub Actions 自动刷新 · 不依赖任何第三方卡片服务</text>
+      <text x="40" y="200" font-size="13" letter-spacing="3" fill="#B9A6C4" font-weight="700">▍语言分布（按代码量）</text>
+<rect x="40.0" y="210" width="539.7" height="18" rx="5" fill="#ED8B00" opacity=".92"/><rect x="581.7" y="210" width="157.4" height="18" rx="5" fill="#3776AB" opacity=".92"/><rect x="741.1" y="210" width="63.4" height="18" rx="5" fill="#563D7C" opacity=".92"/><rect x="806.5" y="210" width="51.5" height="18" rx="5" fill="#8A7A96" opacity=".92"/>
+      <circle cx="45" cy="246" r="5" fill="#ED8B00"/><text x="56" y="250" font-size="12.5" fill="#C6B6D2">Java 66%</text><circle cx="131" cy="246" r="5" fill="#3776AB"/><text x="142" y="250" font-size="12.5" fill="#C6B6D2">Python 19%</text><circle cx="235" cy="246" r="5" fill="#563D7C"/><text x="246" y="250" font-size="12.5" fill="#C6B6D2">CSS 8%</text><circle cx="304" cy="246" r="5" fill="#8A7A96"/><text x="315" y="250" font-size="12.5" fill="#C6B6D2">其他 7%</text>
+      <text x="40" y="286" font-size="11" fill="#7E6E8A">数据每晚由 GitHub Actions 自动刷新 · 不依赖任何第三方卡片服务</text>
     </g>
   </g>
 </svg>

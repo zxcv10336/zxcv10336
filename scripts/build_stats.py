@@ -43,7 +43,7 @@ LANGS = {
     'Java': '#ED8B00', 'Kotlin': '#7F52FF', 'Python': '#3776AB', 'JavaScript': '#F1E05A',
     'TypeScript': '#3178C6', 'Shell': '#89E051', 'Smali': '#B07CFF', 'HTML': '#E34F26',
     'CSS': '#563D7C', 'Vue': '#41B883', 'C': '#555555', 'C++': '#F34B7D',
-    'Batchfile': '#C1F12E', 'PowerShell': '#012456', 'Dockerfile': '#384D54', 'Other': '#9CA3AF',
+    'Batchfile': '#C1F12E', 'PowerShell': '#012456', 'Dockerfile': '#384D54', 'Other': '#9CA3AF', '其他': '#8A7A96',
 }
 
 
@@ -81,10 +81,15 @@ def fetch_stats():
             if r.get('language'):
                 langs[r['language']] = langs.get(r['language'], 0) + 1
     total = sum(langs.values()) or 1
-    top = sorted(langs.items(), key=lambda x: -x[1])[:5]
-    top = [(k, v / total) for k, v in top]
-    rest = 1 - sum(p for _, p in top)
-    if rest > 0.02:
+    ranked = sorted(langs.items(), key=lambda x: -x[1])
+    top, rest = [], 0.0
+    for name, v in ranked:
+        pct = v / total
+        if len(top) < 4 and pct >= 0.05:
+            top.append((name, pct))
+        else:
+            rest += pct
+    if rest > 0.005:
         top.append(('其他', rest))
     since = (datetime.now(timezone.utc) - timedelta(days=365)).strftime('%Y-%m-%d')
     try:
@@ -118,9 +123,10 @@ PANEL = '''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" view
       <text x="40" y="52" font-size="15" letter-spacing="4" fill="#FF8FB1" font-weight="700">▍战绩 / BATTLE RECORD</text>
       <text x="860" y="52" text-anchor="end" font-size="13" fill="#8A7A96">SYNCED __UPDATED__</text>
 __CARDS__
-      <text x="40" y="216" font-size="13" letter-spacing="3" fill="#B9A6C4" font-weight="700">▍语言分布（按代码量）</text>
+      <text x="40" y="200" font-size="13" letter-spacing="3" fill="#B9A6C4" font-weight="700">▍语言分布（按代码量）</text>
 __BARS__
-      <text x="40" y="278" font-size="12" fill="#8A7A96">数据每晚由 GitHub Actions 自动刷新 · 不依赖任何第三方卡片服务</text>
+      __LEGEND__
+      <text x="40" y="286" font-size="11" fill="#7E6E8A">数据每晚由 GitHub Actions 自动刷新 · 不依赖任何第三方卡片服务</text>
     </g>
   </g>
 </svg>
@@ -154,20 +160,21 @@ def build_panel(st):
       </g>''')
 
     colors = ['#FF8FB1', '#FFD166', '#A78BFA', '#7DD3FC', '#34D399', '#8A7A96']
-    bx, by, bw, bh = 40, 232, 820, 22
-    bars, labels = [], []
+    bx, by, bw, bh = 40, 210, 820, 18
+    bars, legend = [], []
     cursor = bx
+    lx = bx
     for i, (name, pct) in enumerate(st['langs']):
         w = max(4, bw * pct)
         c = LANGS.get(name, colors[i % len(colors)])
-        bars.append(f'<rect x="{cursor:.1f}" y="{by}" width="{w-2:.1f}" height="{bh}" rx="6" fill="{c}" opacity=".9"/>')
-        if pct > 0.06:
-            lx = min(max(cursor + 10, bx + 6), bx + bw - 90)
-            labels.append(f'<text x="{lx:.1f}" y="{by+16}" font-size="12" fill="#221826" font-weight="700">{name} {pct*100:.0f}%</text>')
+        bars.append(f'<rect x="{cursor:.1f}" y="{by}" width="{w-2:.1f}" height="{bh}" rx="5" fill="{c}" opacity=".92"/>')
+        legend.append(f'<circle cx="{lx+5}" cy="246" r="5" fill="{c}"/>'
+                      f'<text x="{lx+16}" y="250" font-size="12.5" fill="#C6B6D2">{name} {pct*100:.0f}%</text>')
+        lx += 34 + len(name) * 9 + len(f'{pct*100:.0f}') * 8
         cursor += w
 
     svg = PANEL.replace('__UPDATED__', st['updated']).replace('__CARDS__', ''.join(out)) \
-               .replace('__BARS__', ''.join(bars) + ''.join(labels))
+               .replace('__BARS__', ''.join(bars)).replace('__LEGEND__', ''.join(legend))
     (ASSETS / 'stats-panel.svg').write_text(svg, encoding='utf-8')
 
 
