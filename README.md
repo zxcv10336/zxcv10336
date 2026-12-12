@@ -1,95 +1,206 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="zxcv10336" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="昇卿 SHENGQING —— 白天整理卷宗，晚上把 Android 拆开看看">
+</picture>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=E62E8C&center=true&vCenter=true&width=580&lines=%E5%86%99%E4%BB%A3%E7%A0%81%EF%BC%8C%E4%B9%9F%E5%86%99%E6%95%85%E4%BA%8B%EF%BC%9B;Android+%2F+LSPosed+%2F+AI+%E5%B7%A5%E5%85%B7%E9%93%BE%EF%BC%9B%E6%8A%8A%E5%B0%8F%E4%B8%9C%E8%A5%BF%E5%81%9A%E5%88%B0%E8%83%BD%E7%94%A8%E3%80%82" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-[![站点](https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E7%AB%99-zxcv10336.github.io-E62E8C?style=flat-square&logo=astro&logoColor=white)](https://zxcv10336.github.io)
-[![酷安](https://img.shields.io/badge/%E9%85%B7%E5%AE%89-697912-11A75C?style=flat-square&logo=android&logoColor=white)](https://www.coolapk.com/u/697912)
-[![微信公众号](https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E4%BA%91%E4%B8%8A%E9%A9%BF-07C160?style=flat-square&logo=wechat&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-1370773709@qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1370773709@qq.com)
-[![GitHub](https://img.shields.io/badge/GitHub-zxcv10336-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zxcv10336)
-
-![访客](https://komarev.com/ghpvc/?username=zxcv10336&style=flat-square&color=E62E8C&label=%E8%AE%BF%E5%AE%A2)
-![关注者](https://img.shields.io/github/followers/zxcv10336?style=flat-square&color=5865F2&label=%E5%85%B3%E6%B3%A8)
-![仓库](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fzxcv10336&query=public_repos&label=%E4%BB%93%E5%BA%93&color=9B5DE5&style=flat-square)
+<p>
+  <a href="#角色档案">角色档案</a> ／
+  <a href="#在折腾的东西">在折腾的东西</a> ／
+  <a href="#技能树">技能树</a> ／
+  <a href="#战绩">战绩</a> ／
+  <a href="https://zxcv10336.github.io">博客 ↗</a> ／
+  <a href="https://github.com/zxcv10336?tab=repositories">全部仓库 ↗</a>
+</p>
 
 </div>
 
 ---
 
-## 关于我
+<h2 id="角色档案">角色档案</h2>
 
-白天按部就班，晚上折腾点自己喜欢的东西。项目基本围绕两件事：**让安卓更顺手**，和**让中文写作更省力**。
+<table>
+<tr>
+<td width="52%" valign="top">
 
-- 🔧 **安卓深度定制**：LSPosed 模块、原生 App、资源与反编译分析，偏爱不套壳、不网页跳转的原生体验
-- ✍️ **写作工具链**：网文创作系统、AI 辅助写作、小说转短剧与互动剧
-- 🧪 **偏好**：能本地跑就不上云，能原生就不套壳，界面别割裂
-- 📮 **找我**：酷安私信最快，邮件其次
+<p><strong>升卿</strong>／SHENGQING</p>
 
-## 技术栈
+<p>白天在体制内按流程办事，晚上把 Android 拆成零件再装回去。<br>
+写原生 App、改 LSPosed 模块、也写小说——共同点是：<strong>做出来的东西要真的能被用</strong>，而不是停在演示里。</p>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Smali](https://img.shields.io/badge/Smali-8A2BE2?style=flat-square&logo=android&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+<ul>
+<li>🎖️ <strong>身份</strong>：一级警员（法学在读）／独立开发者</li>
+<li>🌙 <strong>在线时段</strong>：22:00 — 02:00，灵感比睡意先到</li>
+<li>🛠️ <strong>主武器</strong>：Android Studio／Frida／Hexo</li>
+<li>📮 <strong>找人</strong>：酷安私信最快，邮件其次</li>
+</ul>
 
-## 在做的项目
+</td>
+<td width="48%" valign="top">
 
-**MEEFF-ZH** · [仓库](https://github.com/zxcv10336/MEEFF-ZH) · [下载](https://github.com/zxcv10336/MEEFF-ZH/releases/tag/v1.0.7)
+<p><strong>▍角色属性</strong></p>
 
-MEEFF 全局中文汉化的 LSPosed 模块。资源表底层替换 951 条文案，翻不到的交给大模型，覆盖界面、弹窗与聊天；粉色「译」钮短按就地替换、长按隐藏，按位置记住你的选择。
+<table>
+<tr><td>HP&nbsp; 体力</td><td><img src="assets/bar-hp.svg" width="150" alt="HP&nbsp; 体力 100%"></td><td align="right">100</td></tr>
+<tr><td>MP&nbsp; 灵感</td><td><img src="assets/bar-mp.svg" width="150" alt="MP&nbsp; 灵感 72%"></td><td align="right">72</td></tr>
+<tr><td>ATK 拆包</td><td><img src="assets/bar-atk.svg" width="150" alt="ATK 拆包 92%"></td><td align="right">92</td></tr>
+<tr><td>DEF 抗压</td><td><img src="assets/bar-def.svg" width="150" alt="DEF 抗压 84%"></td><td align="right">84</td></tr>
+<tr><td>AGI 手速</td><td><img src="assets/bar-agi.svg" width="150" alt="AGI 手速 76%"></td><td align="right">76</td></tr>
+<tr><td>LUK 玄学</td><td><img src="assets/bar-luk.svg" width="150" alt="LUK 玄学 33%"></td><td align="right">33</td></tr>
+</table>
 
-`Java` `Xposed` `OpenAI 兼容接口`
+<p><sub>※ LUK 偏低，所以喜欢先跑通再提交</sub></p>
 
-**novel-writer-android** · [仓库](https://github.com/zxcv10336/novel-writer-android)
+</td>
+</tr>
+</table>
 
-纯原生安卓写作工具：从一句想法写到完稿，再把小说变成短剧分镜与互动剧。本地存储、自备 AI 接口、支持 Skill 导入与内置 Python 运行时。
+---
 
-`Java` `Android` `离线优先`
+<h2 id="在折腾的东西">在折腾的东西</h2>
 
-**webnovel-forge** · [仓库](https://github.com/zxcv10336/webnovel-forge)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zxcv10336/MEEFF-ZH">
+        <img src="assets/proj-1.svg" width="100%" alt="MEEFF-ZH">
+      </a>
+      <h3><a href="https://github.com/zxcv10336/MEEFF-ZH">MEEFF-ZH · 全局中文汉化</a></h3>
+      <p>把 MEEFF 的 951 条界面文案做资源表底层替换，翻不到的交给大模型兜底；粉色「译」钮短按就地替换、长按隐藏，按位置记住你的选择。</p>
+      <p><code>Java</code> <code>Xposed</code> <code>AI 兜底</code></p>
+      <p><a href="https://github.com/zxcv10336/MEEFF-ZH/releases">下载 ↗</a> ／ <a href="https://github.com/zxcv10336/MEEFF-ZH">源码 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zxcv10336/novel-writer-android">
+        <img src="assets/proj-2.svg" width="100%" alt="novel-writer-android">
+      </a>
+      <h3><a href="https://github.com/zxcv10336/novel-writer-android">novel-writer · 小说工坊</a></h3>
+      <p>纯原生安卓写作工具：从一句想法写到完稿，再把小说拆成短剧分镜与互动剧。本地存储、自备 AI 接口，断网也能接着写。</p>
+      <p><code>Java</code> <code>离线优先</code> <code>分镜</code></p>
+      <p><a href="https://github.com/zxcv10336/novel-writer-android">源码 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zxcv10336/webnovel-forge">
+        <img src="assets/proj-3.svg" width="100%" alt="webnovel-forge">
+      </a>
+      <h3><a href="https://github.com/zxcv10336/webnovel-forge">webnovel-forge · 写作流水线</a></h3>
+      <p>把网文的规矩写成可执行的流程：27 张写作方法卡、18 条硬规则、去 AI 味规则库，加一道交付前的质检闸门。</p>
+      <p><code>Python</code> <code>写作</code> <code>Skill</code></p>
+      <p><a href="https://github.com/zxcv10336/webnovel-forge">源码 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zxcv10336/Patch-Recovery">
+        <img src="assets/proj-4.svg" width="100%" alt="Patch-Recovery">
+      </a>
+      <h3><a href="https://github.com/zxcv10336/Patch-Recovery">Patch-Recovery · 一键 fastbootd</a></h3>
+      <p>给三星动态分区机型的 recovery 镜像打补丁，交给 GitHub Actions 跑，本地不用装一堆环境。</p>
+      <p><code>CI</code> <code>Smali</code> <code>脚本</code></p>
+      <p><a href="https://github.com/zxcv10336/Patch-Recovery">源码 ↗</a></p>
+    </td>
+  </tr>
+</table>
 
-中文同人/网文创作系统，27 张写作方法卡、18 条硬规则、去 AI 味规则库、章节流水线与交付闸门。
+---
 
-`Python` `创作工作流`
+<h2 id="技能树">技能树</h2>
 
-**Patch-Recovery** · [仓库](https://github.com/zxcv10336/Patch-Recovery)
+```text
+Android 逆向
+├─ Smali 手改 · 资源表定位 · so 静态分析
+├─ LSPosed / Xposed 模块（MEEFF-ZH：951 条文案）
+├─ 签名与完整性校验的绕过与验证
+└─ 原则：不改原版逻辑，只补它没做的地方
 
-三星动态分区机型 recovery.img 的 CI 修补服务。
+原生开发
+├─ Java / Kotlin · 拒绝 WebView 套壳
+├─ 全局沉浸式、透明状态栏、动效跟手
+└─ 离线优先：数据先落在本机
 
-`CI` `Android`
+写作工具链
+├─ 提示词 → 方法卡 → 章节流水线
+├─ 去 AI 味：口语、停顿、具体细节
+└─ 小说 → 短剧分镜 → 互动剧
+```
 
-## 贡献
+<p>
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+<img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="Frida" src="https://img.shields.io/badge/Frida-FF4D6D?style=flat-square&logo=frida&logoColor=white">
+<img alt="Hexo" src="https://img.shields.io/badge/Hexo-0E83CD?style=flat-square&logo=hexo&logoColor=white">
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+</p>
+
+---
+
+<h2 id="战绩">战绩</h2>
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/E62E8C/zxcv10336" width="98%" alt="贡献图" />
+<img width="100%" alt="战绩面板：仓库、提交、语言分布" src="assets/stats-panel.svg">
 
-<br/><br/>
+<br>
 
-<img src="https://streak-stats.demolab.com?user=zxcv10336&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.n.j" alt="连续贡献" />
+<img alt="连续贡献" src="https://streak-stats.demolab.com?user=zxcv10336&hide_border=true&background=1A1220&ring=FF8FB1&fire=FFD166&currStreakLabel=FF8FB1&sideLabels=E9DFF0&dates=8A7A96&sideNums=FF8FB1&currStreakNum=FFD166&locale=zh_Hans&date_format=Y.n.j">
 
+<br>
+
+<img width="96%" alt="贡献热力图" src="https://ghchart.rshah.org/FF8FB1/zxcv10336">
+
+<sub>上面的面板由仓库里的脚本每晚自动重算，热力图颜色是站点同款朱红。</sub>
 </div>
+
+---
+
+<h2 id="传送门">传送门</h2>
+
+<p align="center">
+  <a href="https://zxcv10336.github.io"><img alt="博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-%E5%8D%87%E5%8D%BF-FF4D6D?style=for-the-badge&logo=hexo&logoColor=white"></a>
+  <a href="https://www.coolapk.com/u/697912"><img alt="酷安" src="https://img.shields.io/badge/%E9%85%B7%E5%AE%89-697912-11A75C?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://www.xiaohongshu.com/user/profile/5da824c70000000001007f1a"><img alt="小红书" src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E5%8D%87%E5%8D%BF-FF2442?style=for-the-badge&logoColor=white"></a>
+</p>
+<p align="center">
+  <a href="https://space.bilibili.com/1339203925"><img alt="B站" src="https://img.shields.io/badge/B%E7%AB%99-1339203925-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white"></a>
+  <a href="https://weibo.com/u/7340282687"><img alt="微博" src="https://img.shields.io/badge/%E5%BE%AE%E5%8D%9A-7340282687-E6162D?style=for-the-badge&logo=sinaweibo&logoColor=white"></a>
+  <a href="https://www.douyin.com/user/MS4wLjABAAAATDfxVpUxBYARJCy8fdHFWoQO3Ro69R_XDlYYWZ796l0Q6dRl3T5GdVQpxbrHfGYr"><img alt="抖音" src="https://img.shields.io/badge/%E6%8A%96%E9%9F%B3-%E5%8D%83%E5%BE%AE%E6%B5%85-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="mailto:1370773709@qq.com"><img alt="邮箱" src="https://img.shields.io/badge/Email-1370773709%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+---
+
+<details>
+<summary><strong>隐藏剧情：点开看看（不影响主线）</strong></summary>
+
+<br>
+
+> 凌晨两点，最后一次构建通过。
+> 屏幕上那行 `BUILD SUCCESSFUL` 亮得像便利店的灯。
+> 关掉电脑，桌上留着半杯凉掉的茶，和一句没写完的句子。
+
+**Q&A**
+
+- **为什么做这些？** 因为市面上的工具总差一点，差的那一点刚好是我每天都要用的。
+- **为什么坚持原生？** 套壳的东西一断网就露馅，而我想让它在飞机上也能打开。
+- **为什么写小说？** 代码解决「怎么做」，故事回答「为什么」。
+- **彩蛋**：在博客首屏连按 ↑↑↓↓←→←→，不会发生任何事，但你会开心一下。
+
+</details>
 
 ---
 
 <div align="center">
 
-> 能跑起来的才叫想法，跑不起来的只是念头。
+<p><em>能跑起来的才叫想法，跑不起来的只是念头。</em></p>
 
-<sub>如果某个仓库帮到了你，点个 ⭐ 就是最好的鼓励</sub>
+<img alt="访客" src="https://komarev.com/ghpvc/?username=zxcv10336&style=flat-square&color=FF4D6D&label=%E8%AE%BF%E5%AE%A2">
+<img alt="关注者" src="https://img.shields.io/github/followers/zxcv10336?style=flat-square&color=7C5CFF&label=%E5%85%B3%E6%B3%A8">
+<img alt="仓库" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fzxcv10336&query=public_repos&label=%E4%BB%93%E5%BA%93&color=FFD166&style=flat-square">
 
-<br/>
-
-<img src="assets/footer.svg" width="100%" alt="footer" />
+<sub>本页的插画与图形全部手写 SVG，没有一张位图。</sub>
 
 </div>

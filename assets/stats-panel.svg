@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="战绩面板">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1220"/><stop offset="1" stop-color="#241430"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF4D6D" stop-opacity="0"/><stop offset=".5" stop-color="#FF4D6D" stop-opacity=".65"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF8FB1"/><stop offset="1" stop-color="#FFD166"/>
+    </linearGradient>
+    <clipPath id="rt"><rect width="900" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#rt)">
+    <rect width="900" height="300" fill="url(#bg)"/>
+    <circle cx="820" cy="20" r="220" fill="#FF4D6D" opacity=".12"/>
+    <circle cx="60" cy="300" r="180" fill="#7C5CFF" opacity=".12"/>
+    <rect x="0" y="0" width="900" height="3" fill="url(#line)"/>
+    <g font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">
+      <text x="40" y="52" font-size="15" letter-spacing="4" fill="#FF8FB1" font-weight="700">▍战绩 / BATTLE RECORD</text>
+      <text x="860" y="52" text-anchor="end" font-size="13" fill="#8A7A96">SYNCED 2026.12.13</text>
+<g>
+        <rect x="40" y="78" width="186" height="104" rx="14" fill="#ffffff" opacity=".055"/>
+        <rect x="40" y="78" width="186" height="104" rx="14" fill="none" stroke="#FF8FB1" stroke-opacity=".28"/>
+        <text x="60" y="120" font-size="34" font-weight="800" fill="#FF8FB1">6</text>
+        <text x="60" y="154" font-size="13" fill="#C6B6D2">公开仓库</text>
+        <circle cx="204" cy="100" r="4" fill="#FF8FB1" opacity=".7"/>
+      </g><g>
+        <rect x="242" y="78" width="186" height="104" rx="14" fill="#ffffff" opacity=".055"/>
+        <rect x="242" y="78" width="186" height="104" rx="14" fill="none" stroke="#FFD166" stroke-opacity=".28"/>
+        <text x="262" y="120" font-size="34" font-weight="800" fill="#FFD166">59</text>
+        <text x="262" y="154" font-size="13" fill="#C6B6D2">近一年提交</text>
+        <circle cx="406" cy="100" r="4" fill="#FFD166" opacity=".7"/>
+      </g><g>
+        <rect x="444" y="78" width="186" height="104" rx="14" fill="#ffffff" opacity=".055"/>
+        <rect x="444" y="78" width="186" height="104" rx="14" fill="none" stroke="#A78BFA" stroke-opacity=".28"/>
+        <text x="464" y="120" font-size="34" font-weight="800" fill="#A78BFA">Java</text>
+        <text x="464" y="154" font-size="13" fill="#C6B6D2">主力语言</text>
+        <circle cx="608" cy="100" r="4" fill="#A78BFA" opacity=".7"/>
+      </g><g>
+        <rect x="646" y="78" width="186" height="104" rx="14" fill="#ffffff" opacity=".055"/>
+        <rect x="646" y="78" width="186" height="104" rx="14" fill="none" stroke="#7DD3FC" stroke-opacity=".28"/>
+        <text x="666" y="120" font-size="34" font-weight="800" fill="#7DD3FC">5</text>
+        <text x="666" y="154" font-size="13" fill="#C6B6D2">语言种类</text>
+        <circle cx="810" cy="100" r="4" fill="#7DD3FC" opacity=".7"/>
+      </g>
+      <text x="40" y="216" font-size="13" letter-spacing="3" fill="#B9A6C4" font-weight="700">▍语言分布（按代码量）</text>
+<rect x="40.0" y="232" width="541.6" height="22" rx="6" fill="#ED8B00" opacity=".9"/><rect x="583.6" y="232" width="155.1" height="22" rx="6" fill="#3776AB" opacity=".9"/><rect x="740.7" y="232" width="63.6" height="22" rx="6" fill="#563D7C" opacity=".9"/><rect x="806.3" y="232" width="28.4" height="22" rx="6" fill="#F1E05A" opacity=".9"/><rect x="836.7" y="232" width="19.5" height="22" rx="6" fill="#34D399" opacity=".9"/><text x="50.0" y="248" font-size="12" fill="#221826" font-weight="700">Java 66%</text><text x="593.6" y="248" font-size="12" fill="#221826" font-weight="700">Python 19%</text><text x="750.7" y="248" font-size="12" fill="#221826" font-weight="700">CSS 8%</text>
+      <text x="40" y="278" font-size="12" fill="#8A7A96">数据每晚由 GitHub Actions 自动刷新 · 不依赖任何第三方卡片服务</text>
+    </g>
+  </g>
+</svg>
