@@ -142,7 +142,7 @@ Android 逆向
 
 <div align="center">
 
-<img width="100%" alt="战绩面板：仓库、提交、语言分布" src="assets/stats-panel.svg?v=2">
+<img width="100%" alt="战绩面板：仓库、提交、语言分布" src="assets/stats-panel-v2.svg">
 
 <br>
 

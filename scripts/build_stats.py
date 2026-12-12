@@ -175,7 +175,7 @@ def build_panel(st):
 
     svg = PANEL.replace('__UPDATED__', st['updated']).replace('__CARDS__', ''.join(out)) \
                .replace('__BARS__', ''.join(bars)).replace('__LEGEND__', ''.join(legend))
-    (ASSETS / 'stats-panel.svg').write_text(svg, encoding='utf-8')
+    (ASSETS / 'stats-panel-v2.svg').write_text(svg, encoding='utf-8')
 
 
 if __name__ == '__main__':
