@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img src="assets/hero-light.png" width="100%" alt="昇卿 SHENGQING —— 白天整理卷宗，晚上把 Android 拆开看看">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.png">
+  <img src="assets/hero-light-v2.png" width="100%" alt="昇卿 SHENGQING —— 把喜欢的事，做成能跑起来的东西">
 </picture>
 
 <p>
@@ -26,11 +26,11 @@
 
 <p><strong>升卿</strong>／SHENGQING</p>
 
-<p>白天在体制内按流程办事，晚上把 Android 拆成零件再装回去。<br>
+<p>白天按部就班，晚上把 Android 拆成零件再装回去。<br>
 写原生 App、改 LSPosed 模块、也写小说——共同点是：<strong>做出来的东西要真的能被用</strong>，而不是停在演示里。</p>
 
 <ul>
-<li><strong>身份</strong>｜一级警员（法学在读）／独立开发者</li>
+<li><strong>在做的事</strong>｜Android 深度定制 · 原生开发 · 写作工具链</li>
 <li><strong>在线时段</strong>｜22:00 — 02:00，灵感比睡意先到</li>
 <li><strong>主武器</strong>｜Android Studio／Frida／Hexo</li>
 <li><strong>找人</strong>｜酷安私信最快，邮件其次</li>
@@ -162,12 +162,6 @@ Android 逆向
 <p align="center">
   <a href="https://zxcv10336.github.io"><img alt="博客" src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-%E5%8D%87%E5%8D%BF-FF4D6D?style=for-the-badge&logo=hexo&logoColor=white"></a>
   <a href="https://www.coolapk.com/u/697912"><img alt="酷安" src="https://img.shields.io/badge/%E9%85%B7%E5%AE%89-697912-11A75C?style=for-the-badge&logo=android&logoColor=white"></a>
-  <a href="https://www.xiaohongshu.com/user/profile/5da824c70000000001007f1a"><img alt="小红书" src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E5%8D%87%E5%8D%BF-FF2442?style=for-the-badge&logoColor=white"></a>
-</p>
-<p align="center">
-  <a href="https://space.bilibili.com/1339203925"><img alt="B站" src="https://img.shields.io/badge/B%E7%AB%99-1339203925-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white"></a>
-  <a href="https://weibo.com/u/7340282687"><img alt="微博" src="https://img.shields.io/badge/%E5%BE%AE%E5%8D%9A-7340282687-E6162D?style=for-the-badge&logo=sinaweibo&logoColor=white"></a>
-  <a href="https://www.douyin.com/user/MS4wLjABAAAATDfxVpUxBYARJCy8fdHFWoQO3Ro69R_XDlYYWZ796l0Q6dRl3T5GdVQpxbrHfGYr"><img alt="抖音" src="https://img.shields.io/badge/%E6%8A%96%E9%9F%B3-%E5%8D%83%E5%BE%AE%E6%B5%85-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
   <a href="mailto:1370773709@qq.com"><img alt="邮箱" src="https://img.shields.io/badge/Email-1370773709%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
