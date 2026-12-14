@@ -101,6 +101,22 @@
       <p><a href="https://github.com/zxcv10336/Patch-Recovery">源码 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zxcv10336/zxcv10336.github.io/tree/main/blog-manager-android">
+        <img src="assets/proj-5.svg" width="100%" alt="blog-manager">
+      </a>
+      <h3><a href="https://github.com/zxcv10336/zxcv10336.github.io/tree/main/blog-manager-android">blog-manager · 博客管家</a></h3>
+      <p>一个安卓包装两副面孔：读者登进去看文章、评论、发私信、投稿；博主登进去审核、拉黑、收友链、改站点。原生界面，自己配的云函数后端。</p>
+      <p><code>Java</code> <code>CloudBase</code> <code>MIT</code></p>
+      <p><a href="https://github.com/zxcv10336/zxcv10336.github.io/releases">下载 ↗</a> ／ <a href="https://github.com/zxcv10336/zxcv10336.github.io/tree/main/blog-manager-android">源码 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>▍还在本地跑的</strong></p>
+      <p>几个没搬上来的东西：一个把小说拆成互动剧的实验、一套给旧机器续命的脚本、还有一个只在深夜编译通过的半成品。稳定了再放上来。</p>
+      <p><a href="https://github.com/zxcv10336?tab=repositories">全部仓库 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -117,6 +133,7 @@ Android 逆向
 原生开发
 ├─ Java / Kotlin · 拒绝 WebView 套壳
 ├─ 全局沉浸式、透明状态栏、动效跟手
+├─ 单包双角色：同一份代码按账号切界面
 └─ 离线优先：数据先落在本机
 
 写作工具链
