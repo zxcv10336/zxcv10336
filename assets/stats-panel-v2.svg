@@ -18,7 +18,7 @@
     <rect x="0" y="0" width="900" height="3" fill="url(#line)"/>
     <g font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">
       <text x="40" y="52" font-size="15" letter-spacing="4" fill="#FF8FB1" font-weight="700">▍战绩 / BATTLE RECORD</text>
-      <text x="860" y="52" text-anchor="end" font-size="13" fill="#8A7A96">SYNCED 2026.12.22</text>
+      <text x="860" y="52" text-anchor="end" font-size="13" fill="#8A7A96">SYNCED 2026.12.23</text>
 <g>
         <rect x="40" y="78" width="186" height="104" rx="14" fill="#ffffff" opacity=".055"/>
         <rect x="40" y="78" width="186" height="104" rx="14" fill="none" stroke="#FF8FB1" stroke-opacity=".28"/>
