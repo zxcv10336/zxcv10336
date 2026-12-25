@@ -74,6 +74,7 @@
 
 - **[blog-manager · 博客管家](https://github.com/zxcv10336/zxcv10336.github.io/tree/main/blog-manager-android)** —— 一个包两副面孔：读者登进去看文章、评论、发私信、投稿；博主登进去审核、拉黑、收友链、改站点。毛玻璃底栏、单包双角色，全原生。<sub>[下载 ↗](https://github.com/zxcv10336/zxcv10336.github.io/releases)</sub>
 - **[novel-writer · 小说工坊](https://github.com/zxcv10336/novel-writer-android)** —— 从一句想法写到完稿，再把小说拆成分镜与互动剧。本地存储、自备接口，断网也能接着写。
+- **[zhipeiku · 智配库](https://github.com/zxcv10336/zhipeiku-android)** —— 把法规汇编装进口袋：离线法规库、全库条文检索、说清情况就给结论与法条，目录更新走官方栏目加全网检索，新法规实时写进库里。六套主题各有一套字体和形状，不是换色。<sub>[下载 ↗](https://github.com/zxcv10336/zhipeiku-android/releases)</sub>
 - **[webnovel-forge · 写作流水线](https://github.com/zxcv10336/webnovel-forge)** —— 把网文的规矩写成可执行的流程：方法卡、硬规则、去 AI 味规则库，加一道交付前的质检闸门。
 - **[MEEFF-ZH · 全局汉化](https://github.com/zxcv10336/MEEFF-ZH)** —— 九百多条界面文案做资源表底层替换，翻不到的交给大模型兜底；粉色「译」钮短按就地替换、长按隐藏。<sub>[下载 ↗](https://github.com/zxcv10336/MEEFF-ZH/releases)</sub>
 - **[Patch-Recovery · 一键 fastbootd](https://github.com/zxcv10336/Patch-Recovery)** —— 给三星动态分区机型的 recovery 打补丁，交给 Actions 跑，本地不用装一堆环境。
